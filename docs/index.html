@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rpg Fcc</title>
+    <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+    <main>
+        <div class="container">
+            <h1 id="title">Aplication to search rpg creatures</h1>
+            <label for="search-input">
+                <input type="text" id="search-input" required/>
+                <button id="search-button">Search</button>
+            </label>
+            <div id="name-and-id">
+                <span id="creature-name"></span> <span id="creature-id"></span>
+            </div>
+            <div id="weight-and-height">
+                <span id="weight"></span> <span id="height"></span>
+            </div>
+            <div id="types"></div>
+            <div id="description-container">
+                <span id="special-name"></span>
+                <span id="description"></span>
+            </div>
+            <div class="stats">
+                <h2 id="base">Stats</h2>
+                <p id="hp-text"><strong>HP:</strong> <span id="hp"></span></p>
+                <p id="attack-text"><strong>ATTACK:</strong> <span id="attack"></span></p>
+                <p id="defense-text"><strong>DEFENSE:</strong> <span id="defense"></span></p>
+                <p id="special-attack-text"><strong>SPECIAL ATTACK:</strong> <span id="special-attack"></span></p>
+                <p id="special-defense-text"><strong>SPECIAL DEFENSE:</strong> <span id="special-defense"></span></p>
+                <p id="speed-text"><strong>SPEED:</strong> <span id="speed"></span></p>
+            </div>
+        </div>
+    </main>
+    <script src="script.js" defer></script>
+</body>
+</html>

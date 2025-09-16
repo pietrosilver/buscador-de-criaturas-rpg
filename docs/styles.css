@@ -1,0 +1,300 @@
+*, *::before, *::after {
+    box-sizing:border-box;
+}
+body {
+    background: navy;
+}
+main {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.container {
+    width:60dvw;
+    height:75dvh;
+    border:2px solid grey;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    overflow-y: auto;
+    border-radius:35px;
+    background: white;
+    margin-top:2em;
+}
+.stats {
+    width:35dvw;
+    margin-top: 2em;
+    border-top:1px solid black;
+}
+#title {
+    font-size:20px;
+    font-family: Tahoma;
+    text-align: center;
+}
+label {
+    margin-top: 2em;
+}
+button {
+    font-family: 'Courier New', Courier, monospace;
+    background: green;
+    color:white;
+    border-radius: 20px;
+    border:1px solid grey;
+}
+button:hover {
+    cursor:pointer;
+}
+input {
+    border-radius: 20px;
+    border:3px solid grey;
+}
+p {
+    font-family: Tahoma;
+}
+h2 {
+    font-family: 'Courier New', Courier, monospace;
+}
+#name-and-id {
+    margin-top: 2em;
+    margin-bottom: 5px;
+}
+#description-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 2px;
+    margin-bottom: 5px;
+}
+#creature-name {
+    font-size: 20px;
+    font-weight:bold;
+    font-family:Arial, Helvetica, sans-serif;
+}
+#creature-id {
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 20px
+}
+#weight-and-height {
+    margin-bottom: 2px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#special-name {
+    font-size: 20px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#description {
+    font-family: Arial, Helvetica, sans-serif;
+}
+#types {
+    display: flex;
+    width:20dvw;
+    justify-content: center;
+    align-items: center;
+    gap:1em;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.type-fire {
+   background:orange;
+   font-family: Tahoma;
+}
+.type-water {
+    background:aqua;
+    font-family: Tahoma;
+}
+.type-rock {
+    background:grey;
+    font-family: Tahoma;
+}
+.type-electric {
+    background:yellow;
+    font-family: Tahoma;
+}
+.type-dragon {
+    background:indigo;
+    font-family: Tahoma;
+}
+.type-grass {
+    background:green;
+    font-family: Tahoma;
+}
+.type-poison {
+    background:hotpink;
+    font-family: Tahoma;
+}
+.type-ice {
+    background:cyan;
+    font-family: Tahoma;
+}
+.type-fairy {
+    background:brown;
+    font-family: Tahoma;
+}
+.type-ground {
+    background:burlywood;
+    font-family: Tahoma;
+}
+.type-flying {
+    background:blue;
+    font-family: Tahoma;
+}
+.type-bug {
+    background:red;
+    font-family: Tahoma;
+}
+.type-dark {
+    background:teal;
+    font-family: Tahoma;
+}
+.type-psychic {
+    background:palevioletred;
+    font-family: Tahoma;
+}
+.type-steel {
+    background: darkgrey;
+    font-family: Tahoma;
+}
+.type-ghost {
+    background:mediumslateblue;
+    font-family: Tahoma;
+}
+#types-span {
+    border:2px solid black;
+    color:white;
+    width:6em;
+    text-align: center;
+}
+@media (orientation: portrait) and (max-width:500px) {
+.container {
+    width:75dvw;
+    height:75dvh;
+}
+.stats {
+    width:50dvw;
+    margin-top: 2em;
+    border-top:1px solid black;
+}
+#title {
+    font-size:20px;
+    font-family: Tahoma;
+    text-align: center;
+}
+label {
+    margin-top: 2em;
+}
+button {
+    font-family: 'Courier New', Courier, monospace;
+    background: green;
+    color:white;
+    border-radius: 20px;
+    border:1px solid grey;
+}
+button:hover {
+    cursor:pointer;
+}
+input {
+   width:8em;
+}
+p {
+    font-family: Tahoma;
+}
+h2 {
+    font-family: 'Courier New', Courier, monospace;
+}
+#name-and-id {
+    margin-top: 2em;
+    margin-bottom: 5px;
+}
+#description-container {
+    display: flex;
+    width:45dvw;
+    height: 30dvh;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+#creature-name {
+    font-size: 20px;
+    font-weight:bold;
+    font-family:Arial, Helvetica, sans-serif;
+}
+#creature-id {
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 20px
+}
+#weight-and-height {
+    margin-bottom: 2px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#special-name {
+    font-size: 20px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    ;
+}
+#description {
+    font-family: Arial, Helvetica, sans-serif;
+}
+#types {
+    display: flex;
+    width:20dvw;
+    justify-content: center;
+    align-items: center;
+    gap:1em;
+    margin-top: 1em;
+    margin-bottom: 1em;
+}
+#types-span {
+    border:2px solid black;
+    color:white;
+    width:8em;
+    text-align: center;
+}
+}
+@media (orientation: landscape) and (max-width:1000px) {
+    #description-container {
+    display: flex;
+    width:45dvw;
+    height: 40dvh;
+    padding-bottom: 1em;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding-top:1em;
+    margin-bottom: 5px;
+}
+}
+@media (orientation: portrait) and (min-width:501px) {
+    .container {
+        width:75dvw;
+    }
+    #description-container {
+    display: flex;
+    width:40dvw;
+    height: 40dvh;
+    padding-bottom: 1em;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding-top:1em;
+    margin-bottom: 5px;
+}
+}
+@media (orientation: portrait) and (min-width:800px) {
+    .container {
+        height: 60dvh;
+        margin-top: 10em;
+    }
+    #description-container {
+    display: flex;
+    width:40dvw;
+    height: 10dvh;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+}
